@@ -1,4 +1,4 @@
-const BACKGROUND = "#101010"
+const BACKGROUND = "#ffffff"
 const FOREGROUND = "#000000"
 
 console.log(game);
