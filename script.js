@@ -1,5 +1,5 @@
 const BACKGROUND = "#101010"
-const FOREGROUND = "#00ff00"
+const FOREGROUND = "#000000"
 
 console.log(game);
 game.width = 800;
